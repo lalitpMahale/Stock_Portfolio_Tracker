@@ -1,0 +1,31 @@
+Example Console Run
+===================
+
+Welcome to CodeAlpha Stock Portfolio Tracker!
+
+How many stocks do you own? 3
+
+Enter stock symbol #1 (e.g., AAPL): AAPL
+Enter quantity: 5
+
+Enter stock symbol #2 (e.g., AAPL): TSLA
+Enter quantity: 2
+
+Enter stock symbol #3 (e.g., AAPL): GOOG
+Enter quantity: 4
+
+-------------------------------------------------
+Investment Summary:
+AAPL → 5 × $180 = $900
+GOOG → 4 × $140 = $560
+TSLA → 2 × $250 = $500
+-------------------------------------------------
+Total Portfolio Value = $1960
+
+Would you like to save the summary?
+1) .txt  2) .csv  3) both  4) don't save
+Choose an option (1-4): 1
+
+Summary saved to 'output/portfolio_summary.txt'
+
+
